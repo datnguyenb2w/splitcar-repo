@@ -1,0 +1,16 @@
+Package: vn.splitcar.probe
+Name: SplitCar Probe
+Depends: mobilesubstrate, firmware (>= 15.0)
+Description: Tham do DashBoard (CarPlay) tren iOS 16 cho SplitCar. Thu dong hoan toan: khong hook, chi doc metadata va ghi log.
+Maintainer: you
+Author: you
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.3.0~probe2
+Installed-Size: 76
+Filename: ./vn.splitcar.probe_0.3.0~probe2_iphoneos-arm64.deb
+Size: 9760
+MD5sum: fca2175ce024d3b1f55ed0865f3e2a84
+SHA1: dec9bffb20945937f795103b25041bd27c764cc5
+SHA256: 48d8538ef0ff235a6cd53bb458526b63e9e3f256af7fa2c3a5540283c8465012
+

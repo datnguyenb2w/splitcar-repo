@@ -5,3 +5,12 @@ Version: 1.0
 Architectures: iphoneos-arm64
 Components: main
 Description: SplitCar diagnostic packages
+Date: Sat, 12 Dec 2026 09:03:29 GMT
+MD5Sum:
+ 06e319b764afb2656732e56bb9865aa9 570 Packages
+ 3a44f07b76acd2aea262ee0cb5805f74 412 Packages.gz
+ 0f1d607909b1367fc2adf3e6ae15252b 458 Packages.bz2
+SHA256:
+ 033ccc2336949f2233f2c7ff99099c403f03acafe1bd08289088276e4da9bfd6 570 Packages
+ 98602fd8edda82e3957d173eb1028bb50bc26bf186d845d2a6a5be524ab012a3 412 Packages.gz
+ 8b2699f572d47444501534e3a567e8adcd878b2825af73bdc301a3e4a8364f32 458 Packages.bz2
