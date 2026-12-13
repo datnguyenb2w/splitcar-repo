@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: SplitCar - goi kiem thu ca nhan (chi thu khi xe do)
-Date: Sun, 13 Dec 2026 09:32:03 GMT
+Date: Sun, 13 Dec 2026 15:33:16 GMT
 MD5Sum:
- 6998f28e82c9c091f04f681587d5d37a 992 Packages
- f9701fd1c7b04f2a1b14e3fea6c0e483 535 Packages.gz
- bfaac039336ca4853b187680b2d239c7 619 Packages.bz2
+ a879aa856770f355659f6e1cf104940d 1086 Packages
+ 5b9a9033f07168a093605afd1e613875 592 Packages.gz
+ 0220a2d7fb6eeb94a7236591bbfeb81e 681 Packages.bz2
 SHA256:
- 6ae7ea08f7b024158864dbc8052eda11c278bee3f72afc016f48633ab0d8e248 992 Packages
- efce7b507efd560ba0da62596238c49390db48611e0609ce31c96bdbdc88d2ec 535 Packages.gz
- b75fc916566a4ac2337e29854f77c4f8a1fe30d81a6113affa98249e3e80e57b 619 Packages.bz2
+ 34033cca5df897bff5c116411870c786370ce31651d9822953d682f59c1a90cc 1086 Packages
+ 7cf46e6065da070c25e3cc2934f8c18af7ab47a274869d7b1ff8ea2d42d483db 592 Packages.gz
+ 4994ea4bf4f582aa32fbdc1496c39b6ff4bf727c63c409241672989fa9d5909b 681 Packages.bz2
