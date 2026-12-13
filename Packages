@@ -14,3 +14,18 @@ MD5sum: fca2175ce024d3b1f55ed0865f3e2a84
 SHA1: dec9bffb20945937f795103b25041bd27c764cc5
 SHA256: 48d8538ef0ff235a6cd53bb458526b63e9e3f256af7fa2c3a5540283c8465012
 
+Package: vn.splitcar.tweak
+Name: SplitCar
+Depends: mobilesubstrate, firmware (>= 15.0)
+Description: Chia doi man hinh CarPlay, chon 2 ung dung bat ky (ban ca nhan, thu nghiem)
+Maintainer: you
+Author: you
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.2.5-5
+Installed-Size: 180
+Filename: ./vn.splitcar.tweak_0.2.5-5_iphoneos-arm64.deb
+Size: 46678
+MD5sum: 95861442af54328dd4c81837761e48c8
+SHA1: a4b946c447606188bdae5688ce284a36fdb6f0e6
+SHA256: f83f181bd6e094af17fe09ee71d274ba8618314fc0ed09d75d42b20ffcf2b608
