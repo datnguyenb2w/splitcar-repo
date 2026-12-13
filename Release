@@ -2,15 +2,16 @@ Origin: SplitCar
 Label: SplitCar Experimental
 Suite: stable
 Version: 1.0
+Codename: ios
 Architectures: iphoneos-arm64
 Components: main
-Description: SplitCar diagnostic packages
-Date: Sat, 12 Dec 2026 09:03:29 GMT
+Description: SplitCar - goi kiem thu ca nhan (chi thu khi xe do)
+Date: Sun, 13 Dec 2026 08:08:18 GMT
 MD5Sum:
- 06e319b764afb2656732e56bb9865aa9 570 Packages
- 3a44f07b76acd2aea262ee0cb5805f74 412 Packages.gz
- 0f1d607909b1367fc2adf3e6ae15252b 458 Packages.bz2
+ ff68c7de50c9df49a91236f2c78d8fd0 1086 Packages
+ 46a71a37a29b76a4be131c18aae2c2b5 592 Packages.gz
+ fc8f5422840b242eabbd8053e744c936 681 Packages.bz2
 SHA256:
- 033ccc2336949f2233f2c7ff99099c403f03acafe1bd08289088276e4da9bfd6 570 Packages
- 98602fd8edda82e3957d173eb1028bb50bc26bf186d845d2a6a5be524ab012a3 412 Packages.gz
- 8b2699f572d47444501534e3a567e8adcd878b2825af73bdc301a3e4a8364f32 458 Packages.bz2
+ ce189590404ce52b1d1c0dc7f1e2bd8ad031b26b0a732a50634d49665825e93e 1086 Packages
+ ebc098574ac015bc1edbde021f7672163aa1ce5b7136862b4e2c9fafe67f89fe 592 Packages.gz
+ e21f205f5cc98228bdf80ddf9ba0c0d2ac0aed17d53c5071a32a7a7f0327050b 681 Packages.bz2
