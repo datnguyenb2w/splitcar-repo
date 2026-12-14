@@ -11,7 +11,6 @@ Installed-Size: 76
 Filename: ./vn.splitcar.probe_0.3.0~probe2_iphoneos-arm64.deb
 Size: 9760
 MD5sum: fca2175ce024d3b1f55ed0865f3e2a84
-SHA1: dec9bffb20945937f795103b25041bd27c764cc5
 SHA256: 48d8538ef0ff235a6cd53bb458526b63e9e3f256af7fa2c3a5540283c8465012
 
 Package: vn.splitcar.tweak
@@ -22,10 +21,9 @@ Maintainer: you
 Author: you
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 0.2.5-6
+Version: 0.2.5-7.4
 Installed-Size: 196
-Filename: ./vn.splitcar.tweak_0.2.5-6_iphoneos-arm64.deb
-Size: 48388
-MD5sum: c61064caca98d040e7c246ed887a6138
-SHA1: 39e9533bef930f311a0684ce5cde93ea1c9329a9
-SHA256: f6b7c6f76ee7e385315fa5de5cc1528ce896db07c50a2112ea9fdde925536ab2
+Filename: ./vn.splitcar.tweak_0.2.5-7.4_iphoneos-arm64.deb
+Size: 56508
+MD5sum: 17925972e3ba77c58a680f0b2723c025
+SHA256: 0dbc8537068087311ddedff9bf83bfb68b43c4d8dacfb7ae9c4dadd6f6dde183
