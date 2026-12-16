@@ -21,9 +21,9 @@ Maintainer: you
 Author: you
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 0.2.5-9
-Installed-Size: 248
-Filename: ./vn.splitcar.tweak_0.2.5-9_iphoneos-arm64.deb
-Size: 65648
-MD5sum: 8184b92418a70d1ee14525675ed31781
-SHA256: 959ecff50379c7b31ab4b0fe6cdf665dd2acc0ff39cc642d7fb4a5a4c12da062
+Version: 0.2.5-10
+Installed-Size: 264
+Filename: ./vn.splitcar.tweak_0.2.5-10_iphoneos-arm64.deb
+Size: 72330
+MD5sum: 462f1b677d01622404a7c070a0cc6016
+SHA256: f83603658b4af52237f21c04aaeb9c51387f83e4932ad9b76256ab4be2b01fbe
